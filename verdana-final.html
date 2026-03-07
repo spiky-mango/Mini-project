@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VERDANA — Rare Botanicals</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+
+    :root {
+    --cream: #F7F2EA;
+    --ivory: #EDE7D9;
+    --warm-white: #FAF8F4;
+    --sand: #D9CEBC;
+    --taupe: #B5A898;
+    --dark-taupe: #7A6E62;
+    --forest: #2C3B2D;
+    --moss: #4A5E43;
+    --sage: #7A9270;
+    --gold: #C9A96E;
+    --gold-light: #E8D5B0;
+    --charcoal: #2A2520;
+    --dark: #13100d;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; cursor: none; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Jost', sans-serif;
+    background: var(--warm-white);
+    color: var(--charcoal);
+    overflow-x: hidden;
+  }
+    
+  .nav-things{
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+   align-items: center;
+    padding: 22px 60px;
+    border-bottom: 1px solid var(--sand);
+    /* position: sticky; */
+   
+}
+ .logo {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    font-weight: 300;
+    letter-spacing: 8px;
+    color: var(--forest);
+    text-transform: uppercase;
+ }
+
+ .A{
+    color: var(--gold);
+ }
+
+.list-items{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    list-style: none;
+}
+
+.list-items a{
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--dark-taupe);
+    font-weight: 400;
+    /* transition: color 0.3s; */
+    /* position: relative; */
+}
+.list-items a:hover{
+    color: var(--forest)
+}
+.button{
+    
+    background: var(--forest);
+    color: var(--gold-light);
+    border: none;
+    padding: 11px 24px;
+    font-family: 'Jost', sans-serif;
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    cursor: none;
+    transition: all 0.3s;
+  
+}
+
+/* HERO-SECTION */
+
+ .hero {
+      /* display: grid; */
+      /* grid-template-columns: 1fr 1fr; */
+      /* min-height: 88vh; */
+      background: var(--ivory);
+      padding-left: 220px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      /* min-height: 88vh;           */
+  /* background: var(--ivory); */
+      padding: 0 80px 0 120px;
+    }
+
+.title{
+    margin-top: 0px;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 24px;
+    /* padding-top: 70px; */
+}
+.description{
+
+    font-size: 14px;
+    font-weight: 300px ;
+    line-height: 1.8;
+    color: var(--taupe);
+     /* max-width: 360px; */
+      margin-bottom: 44px;
+}
+
+.button:hover { background: var(--moss); }
+.button-2{
+      background: var(--forest);
+    color: var(--gold-light);
+    border: none;
+    padding: 11px 24px;
+    font-family: 'Jost', sans-serif;
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    cursor: none;
+    transition: all 0.3s;
+}
+
+/* products */
+
+.title-2{
+       font-size: 10px;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      color: var(--gold);
+      text-align: center;
+      margin: 30px 30px;
+}
+
+.ohee
+{
+    text-align: center;
+    font-size: 48px;
+    font-weight: 300px;
+    color: var(--forest);
+    line-height: 1.1px;
+    margin-bottom: 40px;
+}
+
+/* ── PRODUCTS SECTION ── */
+
+.Products {
+  padding: 90px 60px;
+  background: var(--cream);
+  text-align: center;
+}
+
+.product-grid{
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+}
+/* ── CARD ── */
+.card {
+  background: var(--ivory);   /* #EDE7D9 */
+  overflow: hidden;
+  text-align: left;
+}
+
+.card img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  display: block;
+}
+
+.product-info {
+  padding: 20px;
+}
+
+.name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  color: #2C3B2D;
+  margin-bottom: 4px;
+}
+
+.latin {
+  font-size: 12px;
+  font-style: italic;
+  color: #A89880;
+  margin-bottom: 14px;
+}
+
+.product-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  color: #2C3B2D;
+}
+
+.add-btn {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #C9A96E;
+  background: none;
+  border: none;
+  cursor: none;
+}
+    /* BANNER-SECTION */
+  .banner{
+     background: var(--forest);
+     margin: 0 60px 90px;
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     min-height: 420px;
+  }
+.banner-text{
+  text-align: left;
+  padding: 70px;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.banner-label{
+     
+   font-size: 10px;
+   letter-spacing: 3px;
+   text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 20px;
+
+}
+.banner-tile{
+   font-family: 'Cormorant Garamond', serif;
+      font-size: 50px;
+      margin-bottom: 20px;
+      font-weight: 300px;
+      color: var(--cream);
+        line-height: 1.1;
+        
+}
+.banner-description{
+  color: var(--taupe);
+  margin-bottom: 36px;
+  letter-spacing: 1.4px;
+  font-size: 13px;
+      font-weight: 300;
+      line-height: 1.8;
+      max-width: 320px;
+
+
+}
+.button-3{
+
+  display: inline-block;
+  background: var(--gold);
+      color: var(--forest);
+      font-size: 11px;
+      border: none;
+      cursor: none;
+       letter-spacing: 2.5px;
+      text-transform: uppercase;
+      padding: 14px 36px;
+      
+}
+.button-3:hover {
+
+  opacity: 0.85;
+}
+
+.banner-image {
+  overflow: hidden;
+  height: 100%;
+}
+
+.banner-image img {
+  width: 100%;       
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.75;
+  display: block;      
+}
+
+/* reviews */
+
+.reviews{
+
+  background-color: var(--cream);
+   padding: 90px 60px; 
+  
+}
+.section-label{
+       font-size: 10px;
+       letter-spacing: 3px;
+       text-transform: uppercase;
+       color: var(--gold);
+       margin-bottom: 14px;  
+       padding-top: 23px;
+ 
+
+}
+
+.section-title{
+
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 50px;
+      margin-bottom: 20px;
+      font-weight: 300;
+      /* color: var(--cream); */
+        line-height: 1.1;
+}
+.section-sub{
+    color: var(--taupe);
+  margin-bottom: 60px;
+  letter-spacing: 1.4px;
+  font-size: 13px;
+      font-weight: 300;
+      line-height: 1.8;
+      max-width: 320px;
+
+}
+
+.text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18px;
+      font-style: italic;
+      line-height: 1.7;
+      color: var(--forest);
+      margin-bottom: 24px;
+    }
+.name {
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      color: var(--forest);
+    }
+
+    .location {
+      font-size: 11px;
+      color: var(--taupe);
+      margin-top: 3px;
+    }
+
+  .testi-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+     .testi-card {
+      background: var(--ivory);
+      padding: 40px 32px;
+      border-top: 2px solid var(--gold);
+    }
+     .star {
+      color: var(--gold);
+      font-size: 12px;
+      letter-spacing: 3px;
+      margin-bottom: 18px;
+    }
+
+    /* JOIN THE COMMUNITY */
+ .newsletter {
+      background: var(--forest);
+      text-align: center;
+      
+      
+      padding: 90px 60px; 
+    }
+
+    .main-heading {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 52px;
+      font-weight: 300;
+      color: var(--cream);
+      margin-bottom: 14px;
+    }
+
+
+    .bottom-line{
+
+       font-size: 13px;
+      font-weight: 300;
+      color: var(--taupe);
+      margin-bottom: 36px;
+     
+    }
+
+    .banner-label-2{
+       font-size: 10px;
+   letter-spacing: 3px;
+   text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 20px; 
+
+    }
+
+    .nl-bt{
+      display: flex;
+      justify-content: center;
+      
+      gap: 0;
+    }
+
+    .nl-input{
+   width: 340px;
+      padding: 15px 22px;
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(201,169,110,0.4);
+      border-right: none;
+      color: var(--cream);
+      font-family: 'Jost', sans-serif;
+      font-size: 13px;
+      outline: none;
+
+    }
+
+    .nl-input::placeholder { color: var(--taupe); }
+
+    .nl-btn {
+      background: var(--gold);
+      color: var(--forest);
+      border: none;
+      padding: 15px 28px;
+      font-family: 'Jost', sans-serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      cursor: none;
+    }
+
+    /* FOOTER */
+
+.hasib{
+  background-color:#2A2520;
+  padding: 70px 60px 36px;
+}
+.footer-grid{
+   display: grid;
+      grid-template-columns: 1.8fr 1fr 1fr 1fr;
+      gap: 60px;
+      padding-bottom: 50px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+}
+.logo-2{
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 28px;
+    font-weight: 300;
+    letter-spacing: 8px;
+    color: white;
+    text-transform: uppercase;
+}
+
+.footer-description {
+      font-size: 12px;
+      font-weight: 300;
+      line-height: 1.9;
+      color: var(--taupe);
+      max-width: 240px;
+      padding-top: 40px;
+    }
+ .footer-heading {
+      font-size: 10px;
+      letter-spacing: 2.5px;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 22px;
+    }
+    .list-card{
+
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      
+    }
+
+    .list-card a{
+       font-size: 12px;
+      font-weight: 300;
+      color: var(--taupe);
+      text-decoration: none;
+    }
+
+    .footer-list a:hover { color: var(--cream); }
+ .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      padding-top: 30px;
+      font-size: 11px;
+      color: var(--taupe);
+      font-weight: 300;
+    }
+
+    /* ── CURSOR ── */
+
+    .cursor-core {
+      width: 6px;
+      height: 6px;
+      background: #fff;
+      border-radius: 50%;
+      position: fixed;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      z-index: 99999;
+      transform: translate(-50%, -50%);
+      box-shadow:
+        0 0 6px 2px rgba(255, 255, 255, 0.9),
+        0 0 12px 4px rgba(201, 169, 110, 0.8),
+        0 0 24px 8px rgba(201, 169, 110, 0.5);
+    }
+
+    .cursor-glow {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      position: fixed;
+      top: 0;
+      left: 0;
+      pointer-events: none;
+      z-index: 99998;
+      transform: translate(-50%, -50%);
+      background: radial-gradient(
+        circle at center,
+        rgba(255, 220, 140, 0.22) 0%,
+        rgba(201, 169, 110, 0.14) 25%,
+        rgba(201, 169, 110, 0.05) 55%,
+        transparent 70%
+      );
+      filter: blur(2px);
+      transition: top 0.1s ease, left 0.1s ease,
+                  width 0.3s ease, height 0.3s ease;
+    }
+
+    .cursor-core.hovered {
+      width: 8px;
+      height: 8px;
+      background: var(--gold);
+      box-shadow:
+        0 0 8px 3px rgba(255, 255, 255, 1),
+        0 0 20px 8px rgba(201, 169, 110, 1),
+        0 0 40px 16px rgba(201, 169, 110, 0.6),
+        0 0 60px 24px rgba(201, 169, 110, 0.2);
+      animation: pulse 0.8s ease-in-out infinite alternate;
+    }
+
+    .cursor-glow.hovered {
+      width: 100px;
+      height: 100px;
+      background: radial-gradient(
+        circle at center,
+        rgba(255, 220, 140, 0.45) 0%,
+        rgba(201, 169, 110, 0.25) 35%,
+        transparent 70%
+      );
+      filter: blur(1px);
+    }
+
+    @keyframes pulse {
+      from { box-shadow:
+        0 0 8px 3px rgba(255,255,255,0.9),
+        0 0 20px 8px rgba(201,169,110,0.9),
+        0 0 40px 16px rgba(201,169,110,0.5); }
+      to   { box-shadow:
+        0 0 12px 5px rgba(255,255,255,1),
+        0 0 28px 12px rgba(201,169,110,1),
+        0 0 55px 22px rgba(201,169,110,0.7); }
+    }
+
+</style>
+
+</head>
+<body>
+
+  <!-- CURSOR -->
+  <div class="cursor-core"></div>
+  <div class="cursor-glow"></div>
+
+    <header>
+        <!-- NAV-SECTION   -->
+
+         <nav class="nav-things">
+
+            <div class="logo">VERD<span class="A" >A</span>NA</div>
+
+           <ul class="list-items">
+            <li> <a href="">Collection</a></li>
+            <li> <a href="">Rare Finds</a></li>
+            <li> <a href="">Accessories</a></li>
+            <li> <a href="">Accessories</a></li>
+            <li> <a href="">Guides</a></li>
+           </ul>
+           <div >
+            <button  class="button">My Cart</button>
+           </div>
+         </nav>
+
+</header>
+    <!-- HERO -->
+   <section class="hero" >
+      <div class="hero-text">
+
+        <p class="title">✦ Rare & Curated Botanicals</p>
+      
+        <h1  style="  font-family: 'Cormorant Garamond', serif;
+      font-size: 72px;
+      font-weight: 300;
+      line-height: 1.05;
+      color: var(--forest);
+      margin-bottom: 24px;">
+            Living Art <br>
+for the
+Refined <br>
+ Home
+        </h1>
+        <p class="description">Thoughtfully sourced, expertly grown. Each plant is 
+            <br>
+            selected for its extraordinary beauty — designed to 
+            <br>
+            transform any space into a sanctuary.</p>
+            <button class="button-2">Explore Collections</button>
+</div>
+
+
+
+
+    <div class="hero-image"  >
+        <img src="Media/Magnificent Monstera.jpg" alt="" style="height: 100vh; width: 420px; object-fit: cover;">
+    </div>
+
+<!-- Products -->
+</section>
+
+ <section class="Products">
+
+  <p class="title-2">The Collection</p>
+  <h1 style="font-family: 'Cormorant Garamond', serif;" class="ohee">Our <em>Botanicals</em></h1>
+  <p class="description" style="text-align: center;">Each specimen selected for rarity, beauty, and vitality.</p>
+
+  <div class="product-grid">
+
+    <div class="card">
+      <img src="Media/43" Tall Artificial Monstera Plant – High Quality Plant for Home Decor.jpg" alt="Monstera">
+      <div class="product-info">
+        <div class="name">Monstera Deliciosa</div>
+        <div class="latin">Monstera deliciosa</div>
+        <div class="product-row">
+          <span class="price">$42.00</span>
+          <button class="add-btn">Add →</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="Media/Fiddle Leaf Fig plant.jpg" alt="Fiddle Leaf">
+      <div class="product-info">
+        <div class="name">Fiddle Leaf Fig</div>
+        <div class="latin">Ficus lyrata</div>
+        <div class="product-row">
+          <span class="price">$89.00</span>
+          <button class="add-btn">Add →</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="Media/Sansevieria (Snake Plant) in Basket.jpg" alt="Snake Plant">
+      <div class="product-info">
+        <div class="name">Snake Plant</div>
+        <div class="latin">Sansevieria trifasciata</div>
+        <div class="product-row">
+          <span class="price">$34.00</span>
+          <button class="add-btn">Add →</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="Media/download.jpg" alt="Bird of Paradise">
+      <div class="product-info">
+        <div class="name">Bird of Paradise</div>
+        <div class="latin">Strelitzia reginae</div>
+        <div class="product-row">
+          <span class="price">$120.00</span>
+          <button class="add-btn">Add →</button>
+        </div>
+      </div>
+    </div>
+       <div class="card">
+      <img src="Media/cactus.jpg" alt="">
+        <div class="product-info">
+           <div class="name">Cacctus</div>
+           <div class="">Will be soon</div>
+           <div class="product-row">
+            <span class="price">Will be soon</span>
+            <button class="add-btn">Add →</button>
+           </div>
+
+        </div>
+
+       
+  </div>
+  
+
+
+
+</section>
+
+<!-- BANNER -->
+<div class="banner">
+  
+     <div class="banner-text">
+      <p class="banner-label">✦ Curated Selection</p>
+      <h2 class="banner-tile">
+        The <span style="color: var(--gold);"><i>Rare</i></span> <br>
+        Collector's Edit
+      </h2>
+      <p class="banner-description">
+        Exceptional specimens for the true plant aficionado. 
+        <br>Sourced from the world's finest nurseries in 
+        strictly limited 
+        <br>quantities.
+      </p>
+      <button class="button-3">Shop the Edit</button>
+     </div>
+     <div class="banner-image">
+      <img src="Media/pic.jpg" alt="Rare Plants">
+    </div>
+</div>
+
+
+<!--CLIENT STORIES  -->
+ <section class="reviews">
+
+    <p class="section-label" style="text-align: center;">Client Stories</p>
+    <h2 class="section-title"style="text-align: center;">Loved by <em>Plant Enthusiasts</em></h2>
+    <p class="section-sub"style="text-align: center;">What our community says.</p>
+
+
+   <div class="testi-grid">
+     <div class="testi-card">
+
+      <div class="star">
+     ★ ★ ★ ★ ★
+      </div>
+
+      <div class="text">
+"The Monstera I received was breathtaking 
+— far exceeding anything I'd found locally. Packaging was exquisite."
+
+      </div>
+      <div class="name">
+        Sophia M.
+      </div>
+      <div class="location">
+        London, UK
+      </div>
+    </div>
+     <div class="testi-card">
+
+      <div class="star">
+     ★ ★ ★ ★ ★
+      </div>
+
+      <div class="text">
+"A truly luxury experience. The rare Calathea arrived in perfect condition and has become the centerpiece of my living room."
+      </div>
+      <div class="name">
+        James R
+      </div>
+      <div class="location">
+New York, USA
+      </div>
+    </div>
+     <div class="testi-card">
+
+      <div class="star">
+     ★ ★ ★ ★ ★
+      </div>
+
+      <div class="text">
+"Verdana's curation is unparalleled. Every plant is healthy, beautifully presented. My go-to for everything botanical."
+
+      </div>
+      <div class="name">
+       Amara T.
+      </div>
+      <div class="location">
+       Sydney, AU
+      </div>
+    </div>
+
+   </div>
+  </section>
+
+<!-- JOIN THE HUB -->
+     <section class="newsletter">
+        <p class="banner-label-2">join the community</p>
+        <h2 class="main-heading">Cultivate Your <i style="color: #C9A96E;">Green World</i></h2>
+       <p class="bottom-line">Rare arrivals, exclusive offers, and expert care advice — straight to your inbox.</p>
+
+       <div class="nl-bt">
+        <input class="nl-input" type="email" placeholder="Your email address">
+      <button class="nl-btn">Subscribe</button>
+       </div>
+     
+
+
+
+
+     </section>
+
+
+     <footer class="hasib">
+
+        <div class="footer-grid">
+
+          <div>
+            <div class="logo-2">VERD<span class="A">A</span>NA</div>
+            <div class="footer-description">Rare and curated botanicals for the discerning home. Ethically sourced,
+               expertly grown.</div>
+          </div>
+
+
+
+
+             <div>
+              <div class="footer-heading">
+                Shop
+              </div>
+              <ul class="list-card">
+                <li><a href="#">Indoor Plants</a></li>
+          <li><a href="#">Outdoor Plants</a></li>
+          <li><a href="#">Rare & Exotic</a></li>
+          <li><a href="#">Accessories</a></li>
+              </ul>
+             </div>
+
+
+      <div>
+        <div class="footer-heading">
+          Information
+        </div>
+        <div class="list-card">
+           <li><a href="#">Our Story</a></li>
+          <li><a href="#">Sustainability</a></li>
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Press</a></li>
+        </div>
+      </div>
+
+
+      <div>
+        <div class="footer-heading">
+          Support
+
+        </div>
+
+        <div class="list-card">
+             <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">FAQs</a></li>
+        </div>
+      </div>
+
+
+        </div>
+
+         </div>
+    <div class="footer-bottom">
+      <span>© 2025 Verdana Botanicals</span>
+      <span>Privacy · Terms</span>
+    </div>
+  </footer>
+
+  <!-- CURSOR SCRIPT -->
+  <script>
+    const core = document.querySelector('.cursor-core');
+    const glow = document.querySelector('.cursor-glow');
+
+    document.addEventListener('mousemove', (e) => {
+      core.style.left = e.clientX + 'px';
+      core.style.top  = e.clientY + 'px';
+
+      glow.style.left = e.clientX + 'px';
+      glow.style.top  = e.clientY + 'px';
+    });
+
+    const hoverTargets = document.querySelectorAll('a, button');
+
+    hoverTargets.forEach(el => {
+      el.addEventListener('mouseenter', () => {
+        core.classList.add('hovered');
+        glow.classList.add('hovered');
+      });
+      el.addEventListener('mouseleave', () => {
+        core.classList.remove('hovered');
+        glow.classList.remove('hovered');
+      });
+    });
+  </script>
+     
+</body>
+</html>
